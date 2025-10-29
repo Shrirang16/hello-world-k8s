@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
       - name: hello-world
-        image: shrirang16/hello-world:latest
+        image: shrirang1695/hello-world:latest
         ports:
         - containerPort: 8080
 
